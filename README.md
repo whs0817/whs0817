@@ -1,16 +1,14 @@
-## Hi there 👋
+### 👋 안녕하세요, 한신대학교 황혜성입니다.
 
-<!--
-**whs0817/whs0817** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+🚀 **Runtime Environment**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> "Theoretical knowledge is a potential, but code is the execution."
+
+```text
+[Status]       : Active 🟢
+[Entity]       : 황혜성 (Hwang Hye-seong)
+[Affiliation]  : Hanshin Univ. AI/SW
+[Focus]        : Deep Learning, Data Science, Backend Logic
+[Location]     : Osan, South Korea
